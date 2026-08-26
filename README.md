@@ -9,6 +9,8 @@ The simulation uses a grid of cells as its initial state (seed) and repeatedly a
 - **Overpopulation:** A live cell with more than 3 live neighbours dies.
 - **Reproduction:** A dead cell with exactly 3 live neighbours becomes alive.
 
+![Conway's Game of Life](screenshot.png)
+
 The project is implemented using [Pygame](https://www.pygame.org/).
 
 ## Controls
